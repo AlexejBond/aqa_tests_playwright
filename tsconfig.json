@@ -1,8 +1,9 @@
+
 {
   // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
     // File Layout
-    //"rootDir": "./src",
+    // "rootDir": "./src",
     "outDir": "./dist",
     "baseUrl": "src",
 
@@ -10,7 +11,6 @@
     // See also https://aka.ms/tsconfig/module
     "module": "nodenext",
     "target": "esnext",
-    
     // For nodejs:
     // "lib": ["esnext"],
     "types": ["node"],
@@ -38,9 +38,8 @@
     "jsx": "react-jsx",
     "verbatimModuleSyntax": false,
     "isolatedModules": true,
-    "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
-    "skipLibCheck": true,
-  }, 
+    "skipLibCheck": true
+  },
   "include": ["src", "playwright.config.ts"]
 }
